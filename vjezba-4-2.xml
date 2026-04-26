@@ -1,0 +1,6 @@
+<narudzba valuta="EUR">
+    <ime>Ivan Horvat</ime>
+    <password>Abc12345</password>
+    <kolicina>10</kolicina>
+    <statusNarudzbe>uObradi</statusNarudzbe>
+</narudzba>
